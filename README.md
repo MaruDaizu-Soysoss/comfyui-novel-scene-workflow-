@@ -3,8 +3,8 @@
 ComfyUI用のワークフロー（`.json`）ファイルです。
 複数の画像からキャラクターの外見情報をそれぞれ読み込ませ、プロンプトで1シーンを描画させる方法を紹介します。これを使えば、好きな小説のシーン画像を好きなだけ生成することができます。
 
-本リポジトリは**日本国内向け**に公開しています。ファイル内のノードやメモも日本語で記載されています。
-*(Note: This repository is intended for users in Japan, and the workflow files inside are written in Japanese.)*
+本リポジトリは**日本語環境向け**に公開しています。ファイル内のノードやメモも日本語で記載されており、サポートやお問い合わせ対応も日本語のみとなります。
+*(Note: This repository and the workflow files are written in Japanese. Please note that support is only available in Japanese.)*
 
 ---
 
